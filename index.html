@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audaz Games</title>
+<link rel="canonical" href="https://audazgames.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Audaz Games">
+<meta property="og:title" content="Audaz Games">
+<meta property="og:description" content="An independent game studio from Brazil. Games with no permission.">
+<meta property="og:url" content="https://audazgames.com/">
+<meta property="og:image" content="https://audazgames.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0613">
+<meta name="description" content="Audaz Games is an independent game studio from Brazil. Its first game is Brazilian Life.">
+<!-- Site do estudio (visual 'Letreiro', escolhido em 2026-12-11): publicar com Tools/publicar_site_audaz.sh. -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='0' fill='%23ff2e88'/%3E%3Cpath d='M32 12 52 52H41l-3-7H26l-3 7H12zm0 17-3.5 8.5h7z' fill='%230a0613'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Archivo:wght@400;600;800&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0d0f; --asphalt:#17171b; --wall:#222228; --bone:#f2ede2; --grey:#a7a39b;
+  --hot:#ff4d1c; --acid:#e6ff2b;
+  --display:"Anton","Impact","Arial Narrow Bold",system-ui,sans-serif;
+  --tag:"Permanent Marker","Marker Felt","Comic Sans MS",cursive;
+  --body:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);background:var(--black);color:var(--bone);line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.4px);background-size:5px 5px}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+main{overflow-x:clip}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:28px;padding-right:28px}
+:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:46px;height:46px;flex:none;transform:rotate(-4deg)}
+.brand b{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.04em;text-transform:uppercase;line-height:.9}
+.brand span{display:block;font-size:11px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:var(--hot);margin-top:4px}
+.nav{display:flex;align-items:center;gap:26px;font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--acid)}
+.lang{display:flex;border:2px solid var(--bone)}
+.lang button{font:800 13px var(--body);letter-spacing:.08em;padding:7px 12px;border:0;background:transparent;color:var(--bone);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--bone);color:var(--black)}
+
+.hero{padding-top:48px;padding-bottom:96px;position:relative}
+.kicker{display:inline-block;background:var(--acid);color:var(--black);font-weight:800;font-size:13px;letter-spacing:.24em;text-transform:uppercase;padding:7px 12px;transform:rotate(-1.5deg)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(64px,13.5vw,196px);line-height:.88;letter-spacing:-.005em;text-transform:uppercase;margin:28px 0 8px}
+.hero h1 em{font-style:normal;display:block;color:transparent;-webkit-text-stroke:2px var(--hot);text-stroke:2px var(--hot)}
+.scrawl{font-family:var(--tag);font-size:clamp(24px,3.4vw,44px);color:var(--hot);transform:rotate(-3deg);display:inline-block;margin:6px 0 30px 6px;line-height:1}
+.hero p.lead{max-width:640px;font-size:clamp(19px,2.1vw,23px);color:#d6d1c6}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:17px 24px;border:3px solid var(--bone);transition:transform .12s,background .12s,color .12s}
+.btn:hover{transform:translate(-2px,-2px) rotate(-.6deg)}
+.btn--hot{background:var(--hot);border-color:var(--hot);color:var(--black)}
+.btn--plain{background:transparent;color:var(--bone)}
+.btn--plain:hover{background:var(--bone);color:var(--black)}
+.tape{background:var(--acid);color:var(--black);font-family:var(--display);font-size:22px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding:10px 0;transform:rotate(-1.2deg) scale(1.03);border-top:3px solid var(--black);border-bottom:3px solid var(--black)}
+.tape span{display:inline-block;padding-right:36px}
+
+.label{font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--acid)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(44px,7vw,92px);line-height:.92;text-transform:uppercase;margin:14px 0 22px}
+
+.game{background:var(--asphalt);padding:110px 0 96px;margin-top:-10px}
+.game__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;margin-top:30px}
+.game__img{position:relative;border:3px solid var(--bone);transform:rotate(-1.6deg);box-shadow:14px 14px 0 var(--hot)}
+.game__img::before{content:"";position:absolute;left:50%;top:-18px;width:130px;height:34px;margin-left:-65px;background:rgba(230,255,43,.85);transform:rotate(3deg)}
+.game p{color:#cfcabf;margin-bottom:16px}
+.facts{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.facts li{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;border:2px solid var(--grey);padding:6px 12px}
+.game .btn{background:var(--acid);border-color:var(--acid);color:var(--black)}
+
+.studio{padding-top:104px;padding-bottom:104px}
+.studio__lead{max-width:780px;font-size:clamp(20px,2.3vw,26px);color:#d6d1c6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.card{background:var(--wall);border-left:6px solid var(--hot);padding:28px 24px}
+.card:nth-child(2){border-color:var(--acid);transform:translateY(18px) rotate(.6deg)}
+.card:nth-child(3){border-color:var(--bone)}
+.card i{display:block;font:normal 34px/1 var(--tag);color:var(--hot);margin-bottom:14px}
+.card:nth-child(2) i{color:var(--acid)}
+.card:nth-child(3) i{color:var(--bone)}
+.card h3{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.02em;text-transform:uppercase;line-height:1;margin-bottom:12px}
+.card p{font-size:16.5px;color:#c4bfb4}
+
+.contact{background:var(--hot);color:var(--black);padding:88px 0}
+.contact .label{color:var(--black)}
+.contact p{max-width:620px;font-size:20px;font-weight:600;margin-bottom:28px}
+.contact .btn{background:var(--black);border-color:var(--black);color:var(--bone)}
+footer{background:var(--black);color:var(--grey);padding:28px 0;font-size:14.5px;border-top:1px solid #2a2a30}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer a{color:var(--bone)}
+
+@media (max-width:820px){
+  body{font-size:17px}
+  .nav a{display:none}
+  .wrap{padding-left:20px;padding-right:20px}
+  .hero{padding-top:28px;padding-bottom:64px}
+  .hero h1 em{-webkit-text-stroke-width:1.5px}
+  .game{padding:84px 0 64px}
+  .studio{padding-top:68px;padding-bottom:68px}
+  .game__grid{grid-template-columns:1fr;gap:38px}
+  .game__img{box-shadow:8px 8px 0 var(--hot)}
+  .cards{grid-template-columns:1fr}
+  .card:nth-child(2){transform:none}
+  .btn{width:100%;justify-content:center}
+  .tape{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+
+<style>
+/* Visual escolhido em 2026-12-11: letreiro de noite (neon). Estas regras ajustam a base acima. */
+:root{--black:#0a0613;--asphalt:#120a22;--wall:#1a1030;--bone:#f6f0ff;--grey:#9d93b8;--hot:#ff2e88;--acid:#2df0ff;
+  --display:"Bungee","Impact",sans-serif;--tag:"Yellowtail","Permanent Marker",cursive}
+body{background-image:radial-gradient(60% 40% at 80% 0%,rgba(255,46,136,.22),transparent 70%),radial-gradient(50% 35% at 0% 30%,rgba(45,240,255,.14),transparent 70%);background-size:auto;background-attachment:fixed}
+.brand b{font-size:22px}
+.hero h1{font-size:clamp(38px,8vw,112px);line-height:1;letter-spacing:0}
+.hero h1 em{color:transparent;-webkit-text-stroke:2px var(--hot);filter:drop-shadow(0 0 10px rgba(255,46,136,.85)) drop-shadow(0 0 28px rgba(255,46,136,.5))}
+.scrawl{font-size:clamp(28px,4vw,52px);color:var(--acid);text-shadow:0 0 12px rgba(45,240,255,.8);transform:rotate(-4deg);margin-top:14px}
+h2{font-size:clamp(28px,4.6vw,60px);line-height:1.02}
+.kicker{box-shadow:0 0 18px rgba(45,240,255,.6)}
+.btn{border-radius:999px}
+.btn--hot{box-shadow:0 0 22px rgba(255,46,136,.6)}
+.tape{transform:none;background:transparent;color:var(--acid);border-color:var(--acid);text-shadow:0 0 10px rgba(45,240,255,.8);font-size:18px}
+.game__img{border-color:var(--hot);border-radius:18px;overflow:visible;transform:rotate(-1deg);box-shadow:0 0 0 3px rgba(255,46,136,.25),0 0 46px rgba(255,46,136,.55)}
+.game__img img{border-radius:15px}
+.game__img::before{display:none}
+.game .btn{box-shadow:0 0 22px rgba(45,240,255,.55)}
+.card{border:2px solid rgba(255,255,255,.14);border-left:2px solid var(--hot);border-radius:16px;box-shadow:inset 0 0 0 1px rgba(255,46,136,.15)}
+.card:nth-child(2){border-color:rgba(255,255,255,.14);border-left-color:var(--acid);transform:translateY(18px)}
+.card:nth-child(3){border-color:rgba(255,255,255,.14);border-left-color:var(--bone)}
+.card i{font-size:40px}
+.card h3{font-size:20px;line-height:1.15}
+.contact{background:linear-gradient(120deg,#ff2e88,#8a2be2);color:#fff}
+.contact .label{color:#fff}
+.contact .btn{border-color:#0a0613}
+@media (max-width:820px){.card:nth-child(2){transform:none}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="Audaz Games">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="0" fill="#ff2e88"/><path d="M32 12 52 52H41l-3-7H26l-3 7H12zm0 17-3.5 8.5h7z" fill="#0a0613"/></svg>
+    <div><b>Audaz</b><span>Games</span></div>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#game" data-en="Our game" data-pt="Nosso jogo">Our game</a>
+    <a href="#studio" data-en="The studio" data-pt="O estúdio">The studio</a>
+    <a href="#contact" data-en="Contact" data-pt="Contato">Contact</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="wrap hero">
+    <span class="kicker" data-en="Independent game studio" data-pt="Estúdio independente de jogos">Independent game studio</span>
+    <h1><span data-en="Games with" data-pt="Jogos sem">Games with</span> <em data-en="no permission." data-pt="pedir licença.">no permission.</em></h1>
+    <span class="scrawl" data-en="audaz = bold, daring" data-pt="audaz: quem ousa">audaz = bold, daring</span>
+    <p class="lead" data-en="Audaz is an independent studio from Brazil. We make games that confront the usual way of doing things and take on the subjects others would rather avoid."
+       data-pt="A Audaz é um estúdio independente brasileiro. Faz jogos que confrontam o modus operandi e encaram os temas que os outros preferem evitar.">Audaz is an independent studio from Brazil. We make games that confront the usual way of doing things and take on the subjects others would rather avoid.</p>
+    <div class="cta">
+      <a class="btn btn--hot" href="#game" data-en="See our first game" data-pt="Conheça o primeiro jogo">See our first game</a>
+      <a class="btn btn--plain" href="#contact" data-en="Get in touch" data-pt="Fale com a gente">Get in touch</a>
+    </div>
+  </section>
+  <div class="tape" aria-hidden="true"><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span><span>///</span><span>Audaz Games</span></div>
+
+  <section class="game" id="game">
+    <div class="wrap">
+      <span class="label" data-en="Our first game" data-pt="Nosso primeiro jogo">Our first game</span>
+      <div class="game__grid">
+        <div class="game__img"><img src="assets/brazilian-life.jpg" width="1600" height="900" alt="Brazilian Life" data-alt-en="The Brazilian Life logo over artwork of five Brazilian cities" data-alt-pt="O logotipo de Brazilian Life sobre as artes de cinco cidades brasileiras"></div>
+        <div>
+          <h2>Brazilian Life</h2>
+          <p data-en="Life stories from different corners of Brazil, told from the inside. The first one is Morro do Sabiá, Rio de Janeiro, 1989."
+             data-pt="Histórias de vida de vários cantos do Brasil, contadas de dentro. A primeira é Morro do Sabiá, Rio de Janeiro, 1989.">Life stories from different corners of Brazil, told from the inside. The first one is Morro do Sabiá, Rio de Janeiro, 1989.</p>
+          <ul class="facts">
+            <li data-en="In development" data-pt="Em desenvolvimento">In development</li>
+            <li data-en="PC and Mac" data-pt="PC e Mac">PC and Mac</li>
+          </ul>
+          <a class="btn" href="https://brazilianlifegame.com/" data-en="Visit the game's site" data-pt="Visitar o site do jogo">Visit the game's site</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap studio" id="studio">
+    <span class="label" data-en="The studio" data-pt="O estúdio">The studio</span>
+    <h2 data-en="Bold on purpose." data-pt="Audaz de propósito.">Bold on purpose.</h2>
+    <p class="studio__lead" data-en="We are small, independent and answer to no one. That is the point: it lets us make the games a bigger studio would talk itself out of."
+       data-pt="Somos pequenos, independentes e não devemos satisfação a ninguém. É de propósito: assim dá para fazer os jogos que um estúdio maior desistiria de fazer.">We are small, independent and answer to no one. That is the point: it lets us make the games a bigger studio would talk itself out of.</p>
+    <div class="cards">
+      <article class="card"><i>01</i><h3 data-en="No subject off limits" data-pt="Tema difícil não assusta">No subject off limits</h3><p data-en="If a subject is controversial, that is a reason to look at it closely, not to look away." data-pt="Se o tema é polêmico, é motivo para olhar de perto, não para desviar o olho.">If a subject is controversial, that is a reason to look at it closely, not to look away.</p></article>
+      <article class="card"><i>02</i><h3 data-en="Against the formula" data-pt="Contra a fórmula">Against the formula</h3><p data-en="We don't start from what the market says a game should be. We start from what the game needs to say." data-pt="A gente não parte do que o mercado diz que um jogo deve ser. Parte do que o jogo precisa dizer.">We don't start from what the market says a game should be. We start from what the game needs to say.</p></article>
+      <article class="card"><i>03</i><h3 data-en="From the street up" data-pt="Do chão da rua">From the street up</h3><p data-en="Our games come from real places and real people in Brazil, in their own voice." data-pt="Nossos jogos vêm de lugares e de gente de verdade do Brasil, com a voz que eles têm.">Our games come from real places and real people in Brazil, in their own voice.</p></article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="label" data-en="Contact" data-pt="Contato">Contact</span>
+      <h2 data-en="Say it to our face." data-pt="Fala com a gente.">Say it to our face.</h2>
+      <p data-en="Press, partnerships or a question about the game: the quickest way to reach us today is on X."
+         data-pt="Imprensa, parceria ou pergunta sobre o jogo: hoje o caminho mais rápido é o X.">Press, partnerships or a question about the game: the quickest way to reach us today is on X.</p>
+      <a class="btn" href="https://x.com/BrazilLifeGame" target="_blank" rel="noopener" data-en="@BrazilLifeGame on X" data-pt="@BrazilLifeGame no X">@BrazilLifeGame on X</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Audaz Games</span><a href="https://brazilianlifegame.com/">brazilianlifegame.com</a></div></footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.lang button');
+  function set(l){
+    document.documentElement.lang=l==='pt'?'pt-BR':'en';
+    document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+    document.querySelectorAll('[data-alt-en]').forEach(function(e){e.alt=e.getAttribute('data-alt-'+l)});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l))});
+    try{localStorage.setItem('audaz-lang',l)}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem('audaz-lang')}catch(e){}
+  set(saved||((navigator.language||'en').toLowerCase().indexOf('pt')===0?'pt':'en'));
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang)})});
+})();
+</script>
+
+</body>
+</html>
